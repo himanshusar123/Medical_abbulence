@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database files
+data/meditrack.db
+data/meditrack.db-journal
+
+# Streamlit config/credentials
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

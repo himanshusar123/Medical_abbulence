@@ -1,0 +1,6 @@
+
+kafka-python
+streamlit
+plotly
+pandas
+faker
